@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    height: auto;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 25px;
+}
+
+h4 {
+    font-size: 1.5rem;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+ul li a {
+    display: block;
+    padding: 5px;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+ul li a:hover {
+    color: #1da1f2;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: #1c262e;
+    color: #535e63;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+}
+
+.menu-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.menu-btn {
+    display: none;
+    font-size: 25px;
+    background: transparent;
+    color: #334155;
+    padding: 5px 10px;
+    cursor: pointer;
+    z-index: 101;
+}
+
+
+.menu-panel {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 75%;
+    height: 100vh;
+    background-color: black;
+    z-index: 100;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-panel a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+}
+
+.menu-panel a:hover {
+    color: #38bdf8;
+}
+
+
+.menu-btn:focus + .menu-panel,
+.menu-panel:hover {
+    display: flex;
+}
+
+.sec {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding: 20px;
+    gap: 30px;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    width: 450px;
+    max-width: 100%;
+    gap: 20px;
+}
+
+.hero h3 {
+    font-size: 2.2rem;
+    color: #334155;
+}
+
+span {
+    color: #1da1f2;
+}
+
+p {
+    font-size: 1rem;
+    color: gray;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.hero button {
+    background:linear-gradient(to right,grey,black);
+    color:white;
+    border-radius: 20px;
+    padding: 15px 25px;
+    width: fit-content;
+    align-self: center;
+}
+
+img {
+    max-width: 450px;
+    width: 100%;
+    height: auto;
+}
+
+@media (width <= 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .head nav {
+        display: none;
+    }
+
+    .sec {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        width: 100%;
+        text-align: center;
+    }
+}
